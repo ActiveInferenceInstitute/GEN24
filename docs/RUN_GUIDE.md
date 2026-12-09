@@ -134,7 +134,7 @@ parts.
 - The live LLM stages in `GEN-24/` need `GEN-24/LLM_keys.key` and provider
   budget. The suite stubs the client, so a green gate is not evidence that a
   live request works.
-- `ARCANGEL1_0_2.ipynb` needs Colab and Google Drive data.
+- `ARCANGEL1_0_2.ipynb` (restored with `scripts/fetch_release_assets.sh`) needs Colab and Google Drive data.
 - The NHIM sketch's language-model and attention paths need model downloads
   that are not vendored.
 - The GNN checkout is not fetched by `run.sh`. The `gnn` arm resolves it from

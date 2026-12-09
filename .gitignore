@@ -130,3 +130,8 @@ cython_debug/
 GEN-24/LLM_keys.key
 *.pem
 *.cert
+
+# Large experimental notebook kept out of the repository (see
+# assets/release-manifest.tsv); scripts/fetch_release_assets.sh restores it
+# from the large-files-v1 release.
+ARCANGEL1_0_2.ipynb

@@ -40,7 +40,8 @@ scripts/gate_metrics.py           Generate docs/_generated/GATE_METRICS.md
 tests/                            Test suite (no API key or network required)
 run.sh                            Gate entry point: lint, test, docs, gnn arms
 pytest.ini                        Pinned pytest rootdir and test paths
-ARCANGEL1_0_2.ipynb               Google Colab notebook
+assets/release-manifest.tsv       Files kept out of Git (large-files-v1 release)
+scripts/fetch_release_assets.sh   Restore them, checking each SHA-256
 ```
 
 ## Requirements
@@ -113,7 +114,12 @@ The checked-in translation artifacts are larger than the current language lists 
 
 ## Notebook
 
-`ARCANGEL1_0_2.ipynb` is designed for Google Colab and begins by mounting Google Drive. It imports a broad scientific/ML stack and expects ARC-style challenge data in the notebook environment. It is not the same pipeline as `GEN-24/`. See [docs/notebook.md](docs/notebook.md).
+`ARCANGEL1_0_2.ipynb` (14.6 MB, mostly embedded outputs) is kept out of Git and attached to the
+[`large-files-v1`](https://github.com/ActiveInferenceInstitute/GEN24/releases/tag/large-files-v1)
+release; restore it at the repository root with `scripts/fetch_release_assets.sh`, which checks
+its SHA-256 against [`assets/release-manifest.tsv`](assets/release-manifest.tsv).
+
+It is designed for Google Colab and begins by mounting Google Drive. It imports a broad scientific/ML stack and expects ARC-style challenge data in the notebook environment. It is not the same pipeline as `GEN-24/`. See [docs/notebook.md](docs/notebook.md).
 
 ## License
 
