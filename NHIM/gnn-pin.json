@@ -1,20 +1,20 @@
 {
   "schema": "gnn-importer-pin/v1",
   "repository": "ActiveInferenceInstitute/Generalized_Notation_Notation",
-  "tag": "v5.1.0",
-  "revision": "75c834bd8519dc7b5adc4d24f16bf393cfd1ecdf",
-  "recorded": "2026-11-24",
+  "tag": "v6.0.0",
+  "revision": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+  "recorded": "2026-12-09",
   "parser_entrypoint": "gnn.parsers.markdown_parser.MarkdownGNNParser",
   "spec": "NHIM/nhim_inquiry_agent.gnn.md",
   "implementation": "NHIM/nhim_model.py",
   "validator": "scripts/validate_gnn_spec.py",
   "parser_files": {
-    "src/gnn/parsers/markdown_parser.py": "150f2994dc7e95bea30e7b226d86220eb319fcff64489503df20a307cf7b097c",
-    "src/gnn/parsers/markdown_parser_parameter.py": "2e94e88c79b8998387f2a1c53fe88dcc45adc498c47c30f7ec3bd577a8072061",
-    "src/gnn/parsers/common.py": "ade640beffbf18e6f99dc7b9e3ac5993e5a183652da096ceeb0014b77f3f5527",
+    "src/gnn/parsers/markdown_parser.py": "f17b80e5dc3033590f4c808484a286484b81fb291d5cd2f4bac18158545b4942",
+    "src/gnn/parsers/markdown_parser_parameter.py": "4d2118a7c65b4dcff094f2db47f9724f525009f20ee665e626c5c837d1ea4fa9",
+    "src/gnn/parsers/common.py": "e63b6bded91b0c296aba183b45708aa60bcd369b9132c75fcee229707b1ef91d",
     "src/gnn/parsers/converters.py": "e1ef9366ee5f3014fed75867f1b02c4f141b8496819b3bb47d6eaa5915fed9c0",
-    "src/gnn/schema/parser.py": "4913fdd970ea046917bd1f02460bf3b3c3cbe42cca47651e9a8b95cd064506f4",
-    "docs/gnn/gnn_syntax.md": "4656e7266c32a63acc3a0f14d19496d9e55857bac6a75f5a3ecf1d546e97cacc"
+    "src/gnn/schema/parser.py": "c76cc4c8120532d206acb4823f746171ac484ab6e090e03763a31bb18386db07",
+    "docs/gnn/gnn_syntax.md": "31708823afb4410a1d1610fce754ff29bcbb0634c5a5f82726117467b708fc82"
   },
   "notes": [
     "Pin read from the pinned commit with 'git -C <gnn> show <commit>:<path>', never from a live working tree.",
