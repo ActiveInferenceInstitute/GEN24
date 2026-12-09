@@ -50,8 +50,8 @@ The specification is validated against a pinned revision of the upstream
 repository, never against a live working tree:
 
 - Repository: `ActiveInferenceInstitute/Generalized_Notation_Notation`
-- Release: `v5.1.0`, commit `75c834bd8519dc7b5adc4d24f16bf393cfd1ecdf`
-  (`Release GNN 5.1.0 with the downstream importer registry (#385)`, 2026-11-12)
+- Release: `v6.0.0`, commit `574a43ed25670d52e1e6c0a8418ab25cb2f47041`
+  (`Generalized Notation Notation v6.0.0`, 2026-12-03)
 - Parser entrypoint: `gnn.parsers.markdown_parser.MarkdownGNNParser`
 - Recorded SHA-256 for every parser file the validator depends on
   (`src/gnn/parsers/*`, `src/gnn/schema/parser.py`, `docs/gnn/gnn_syntax.md`)
@@ -60,7 +60,7 @@ repository, never against a live working tree:
 `gnn-importer-pin/v1`, with `repository`, `tag`, `revision`, `recorded`,
 `parser_entrypoint`, `spec`, `implementation`, `validator` and `parser_files`.
 Treat it as the contract between this repository and the upstream parser.
-The `revision` and `tag` keys match the [courses pin](https://github.com/ActiveInferenceInstitute/courses/blob/690de7c28bec35dad393f53a78928736da5433ca/.github/gnn-pin.json).
+The `revision` and `tag` keys match the [courses pin](https://github.com/ActiveInferenceInstitute/courses/blob/51dc57e9f49a2fc9da2c1ce00649a2348495dbdf/.github/gnn-pin.json).
 
 The CI side of that contract is recorded in
 [`../.github/GNN.md`](../.github/GNN.md): the `gnn-conformance` job key, its
